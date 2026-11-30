@@ -184,6 +184,7 @@ fixtures = [
 after_migrate = [
 	"vivira_custom.rooms_management.setup.ensure_room_rent_slip_payment_entry_field",
 	"vivira_custom.vehicle_fuel_management.setup.after_migrate",
+	"vivira_custom.patches.ensure_workspace_launcher_icons.execute",
 ]
 
 # Scheduled Tasks

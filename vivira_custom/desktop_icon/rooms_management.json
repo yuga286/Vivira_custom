@@ -1,0 +1,22 @@
+{
+ "app": "vivira_custom",
+ "creation": "2026-11-30 00:00:00.000000",
+ "docstatus": 0,
+ "doctype": "Desktop Icon",
+ "hidden": 0,
+ "icon": "home",
+ "icon_type": "Link",
+ "idx": 31,
+ "label": "Rooms Management",
+ "link_to": "Rooms Management",
+ "link_type": "Workspace Sidebar",
+ "logo_url": "/assets/vivira_custom/images/rooms_management.svg",
+ "modified": "2026-11-30 00:00:00.000000",
+ "modified_by": "Administrator",
+ "name": "Rooms Management",
+ "owner": "Administrator",
+ "parent_icon": "",
+ "restrict_removal": 0,
+ "roles": [],
+ "standard": 1
+}

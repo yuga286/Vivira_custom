@@ -335,14 +335,16 @@ def ensure_desktop_icon(workspace):
 	values = {
 		"label": workspace.name,
 		"app": "vivira_custom",
-		"icon_type": "Link",
-		"link_type": "Workspace Sidebar",
-		"link_to": workspace.name,
+		"icon_type": "App",
+		"link_type": "External",
+		"link": "/app/vehicle-fuel-management",
+		"link_to": None,
 		"icon": workspace.icon or "fuel",
 		"hidden": 0,
 		"standard": 1,
 		"idx": 30,
 		"parent_icon": "",
+		"restrict_removal": 0,
 	}
 	if frappe.db.exists("Desktop Icon", icon_name):
 		frappe.db.set_value("Desktop Icon", icon_name, values, update_modified=False)

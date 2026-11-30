@@ -6,6 +6,7 @@ ICONS = (
 	{
 		"label": "Vehicle Fuel Management",
 		"workspace": "Vehicle Fuel Management",
+		"link": "/app/vehicle-fuel-management",
 		"logo_url": "/assets/vivira_custom/images/vehicle_fuel_management.svg",
 		"icon": "fuel-pump",
 		"idx": 30,
@@ -13,6 +14,7 @@ ICONS = (
 	{
 		"label": "Rooms Management",
 		"workspace": "Rooms Management",
+		"link": "/app/rooms-management",
 		"logo_url": "/assets/vivira_custom/images/rooms_management.svg",
 		"icon": "home",
 		"idx": 31,
@@ -59,15 +61,17 @@ def ensure_icon(config):
 	values = {
 		"label": config["label"],
 		"app": APP_NAME,
-		"icon_type": "Link",
-		"link_type": "Workspace Sidebar",
-		"link_to": config["workspace"],
+		"icon_type": "App",
+		"link_type": "External",
+		"link": config["link"],
+		"link_to": None,
 		"icon": config["icon"],
 		"logo_url": config["logo_url"],
 		"hidden": 0,
 		"standard": 1,
 		"idx": config["idx"],
 		"parent_icon": "",
+		"restrict_removal": 0,
 	}
 
 	icon_name = frappe.db.exists("Desktop Icon", config["label"])
